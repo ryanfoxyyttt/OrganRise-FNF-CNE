@@ -1,7 +1,7 @@
 var crtShader:CustomShader;
 
 function create() {
-    crtShader = new CustomShader("vhs-crt");
+    crtShader = new CustomShader("vhs");
 }
 
 function postCreate() {
