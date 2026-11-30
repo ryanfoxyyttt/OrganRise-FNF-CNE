@@ -1,0 +1,14 @@
+{
+	"opponentModeAllowed": false,
+	"icon": "face",
+	"difficulties": [
+		"Hard"
+	],
+	"color": "#6C0000",
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "ArtFire",
+	"needsVoices": true,
+	"beatsPerMeasure": 4,
+	"bpm": 240
+}

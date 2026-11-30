@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character camx="160" camy="-320">
+	<anim name="idle" anim="idle" x="-321" y="172" fps="12" loop="true"/>
+	<anim name="singDOWN" anim="idle" x="-321" y="172" fps="12" loop="true"/>
+	<anim name="singRIGHT" anim="idle" x="-321" y="172" fps="12" loop="true"/>
+	<anim name="singLEFT" anim="idle" x="-321" y="172" fps="12" loop="true"/>
+	<anim name="singUP" anim="idle" x="-321" y="172" fps="12" loop="true"/>
+</character>
