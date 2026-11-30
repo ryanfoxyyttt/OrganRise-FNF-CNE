@@ -6,4 +6,5 @@ function create() {
 
 function postCreate() {
     camHUD.addShader(crtShader);
+    camGame.addShader(crtShader);
 }
