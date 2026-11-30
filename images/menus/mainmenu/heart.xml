@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="heart.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="heartbeat0000" x="0" y="0" width="453" height="576" frameX="-155" frameY="-77" frameWidth="700" frameHeight="700"/>
+	<SubTexture name="heartbeat0001" x="453" y="0" width="481" height="541" frameX="-115" frameY="-60" frameWidth="700" frameHeight="700"/>
+	<SubTexture name="heartbeat0002" x="0" y="576" width="424" height="611" frameX="-153" frameY="-26" frameWidth="700" frameHeight="700"/>
+	<SubTexture name="heartbeat0003" x="424" y="576" width="383" height="543" frameX="-169" frameY="-68" frameWidth="700" frameHeight="700"/>
+	<SubTexture name="heartbeat0004" x="424" y="576" width="383" height="543" frameX="-169" frameY="-68" frameWidth="700" frameHeight="700"/>
+	<SubTexture name="heartbeat0005" x="424" y="576" width="383" height="543" frameX="-169" frameY="-68" frameWidth="700" frameHeight="700"/>
+	<SubTexture name="heartbeat0006" x="424" y="576" width="383" height="543" frameX="-169" frameY="-68" frameWidth="700" frameHeight="700"/>
+	<SubTexture name="heartbeat0007" x="424" y="576" width="383" height="543" frameX="-169" frameY="-68" frameWidth="700" frameHeight="700"/>
+</TextureAtlas>
