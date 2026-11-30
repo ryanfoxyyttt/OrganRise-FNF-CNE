@@ -23,7 +23,9 @@ var timer:FlxTimer;
 static var heartClickCount:Int;
 
 function create() {
-    FlxG.sound.music.volume = 0;
+    // playing menu music if its not playing
+    if (FlxG.sound.music == null) CoolUtil.playMenuSong();
+    if (FlxG.sound.music != null) FlxG.sound.music.volume = 0;
 
     // creating heart
     heart = new FlxSprite(960, 136);
@@ -55,15 +57,15 @@ function create() {
 
     // create pixelate shader
     pixelate = new CustomShader("pixel");
-}
 
-function postCreate() {
     // configuring shader
     pixelate.size = 2.5;
 
     // applying shader on heart
     heart.shader = pixelate;
+}
 
+function postCreate() {
     FlxG.mouse.visible = true;
 
     canSelect = true;
@@ -106,6 +108,10 @@ function update() {
             canSelect = false;
             pixelTween =  FlxTween.tween(pixelate, { "size": 16 }, 5, {ease: FlxEase.quintInOut});
             timer = new FlxTimer().start(3.0, function(_) {
+                if (pixelTween != null) pixelTween.cancel();
+                FlxFlicker.stopFlickering(playButt);
+                heart.shader = null;
+                pixelate = null;
                 PlayState.loadSong("dadbattle", "hard");
                 FlxG.switchState(new PlayState());
             });
@@ -133,5 +139,9 @@ function beatHit(curBeat:Int) {
 }
 
 function destroy() {
-    FlxG.sound.music.volume = 1;
+    if (pixelTween != null) pixelTween.cancel();
+    FlxFlicker.stopFlickering(playButt);
+    heart.shader = null;
+    pixelate = null;
+    if (FlxG.sound.music != null) FlxG.sound.music.volume = 1;
 }
