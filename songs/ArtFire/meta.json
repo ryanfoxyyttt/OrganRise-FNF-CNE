@@ -1,4 +1,6 @@
 {
+	"customValues": {},
+	"color": "#000000",
 	"opponentModeAllowed": false,
 	"icon": "face",
 	"difficulties": [
@@ -10,5 +12,5 @@
 	"displayName": "ArtFire",
 	"needsVoices": true,
 	"beatsPerMeasure": 4,
-	"bpm": 240
+	"bpm": 140
 }

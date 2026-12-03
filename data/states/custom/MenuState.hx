@@ -15,6 +15,7 @@ var heart:FlxSprite = null;
 var staticc:FlxSprite = null;
 var pixelate:CustomShader;
 var playButt:FlxText;
+var logo:FlxText;
 var buttTween1:FlxTween;
 var buttTween2:FlxTween;
 var pixelTween:FlxTween;
@@ -36,9 +37,21 @@ function create() {
     heart.alpha = 0.25;
     add(heart);
 
+    // creating text logo
+    logo = new FlxText(0, 0, 0, "Organ Rise", 82);
+    logo.font = "fonts/creepynarrows.ttf";
+    logo.alignment = FlxTextAlign.CENTER;
+    logo.color = FlxColor.RED;
+    logo.setBorderStyle(FlxTextBorderStyle.SHADOW, FlxColor.WHITE, 4);
+    logo.alpha = 0.15;
+    logo.screenCenter(FlxAxes.X);
+    logo.y = 120;
+    add(logo);
+    trace(logo.x, logo.y);
+
     // creating text button
     playButt = new FlxText(0, 0, 0, "PLAY", 52);
-    playButt.font = "fonts/vcr.ttf";
+    playButt.font = "fonts/creepynarrows.ttf";
     playButt.alignment = FlxTextAlign.CENTER;
     playButt.color = FlxColor.RED;
     playButt.setBorderStyle(FlxTextBorderStyle.SHADOW, FlxColor.WHITE, 4);
@@ -112,8 +125,9 @@ function update() {
                 FlxFlicker.stopFlickering(playButt);
                 heart.shader = null;
                 pixelate = null;
-                PlayState.loadSong("dadbattle", "hard");
-                FlxG.switchState(new PlayState());
+                // PlayState.loadSong("dadbattle", "hard");
+                // FlxG.switchState(new PlayState());
+                FlxG.switchState(new FreeplayState());
             });
         }
 

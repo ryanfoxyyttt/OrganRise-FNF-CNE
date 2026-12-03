@@ -1,0 +1,10 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/childart/" name="Childart">
+	<use-extension script="dropshadow-effect"/>
+
+	<sprite x="-115.624502923856" sprite="static/wtfisthis" y="117.43695535209" type="none" scale="1.31917631917632" color="#FF0000" name="wtfisthis"/>
+	<girlfriend/>
+	<dad ds_applyShader="true" ds_color="#ec0000" ds_antialiasAmt="2" ds_angle="180" ds_brightness="-58"/>
+	<boyfriend ds_applyShader="true" ds_color="#ec0000" ds_antialiasAmt="2" ds_angle="180" ds_brightness="-58"/>
+	<sprite x="480" sprite="animated/paperbg" y="860" scale="3" name="paper"/>
+</stage>

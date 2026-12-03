@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="paperbg.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="paper0000" x="0" y="0" width="740" height="1317" frameX="2" frameY="2" frameWidth="736" frameHeight="1313"/>
+	<SubTexture name="paper0001" x="0" y="0" width="740" height="1317" frameX="2" frameY="2" frameWidth="736" frameHeight="1313"/>
+	<SubTexture name="paper0002" x="0" y="0" width="740" height="1317" frameX="2" frameY="2" frameWidth="736" frameHeight="1313"/>
+	<SubTexture name="paper0003" x="0" y="0" width="740" height="1317" frameX="2" frameY="2" frameWidth="736" frameHeight="1313"/>
+	<SubTexture name="paper0004" x="0" y="0" width="740" height="1317" frameX="2" frameY="2" frameWidth="736" frameHeight="1313"/>
+	<SubTexture name="paper0005" x="0" y="0" width="740" height="1317" frameX="2" frameY="2" frameWidth="736" frameHeight="1313"/>
+	<SubTexture name="paper0006" x="740" y="0" width="1028" height="687" frameX="2" frameY="2" frameWidth="1024" frameHeight="683"/>
+	<SubTexture name="paper0007" x="740" y="0" width="1028" height="687" frameX="2" frameY="2" frameWidth="1024" frameHeight="683"/>
+	<SubTexture name="paper0008" x="740" y="0" width="1028" height="687" frameX="2" frameY="2" frameWidth="1024" frameHeight="683"/>
+	<SubTexture name="paper0009" x="740" y="0" width="1028" height="687" frameX="2" frameY="2" frameWidth="1024" frameHeight="683"/>
+	<SubTexture name="paper0010" x="740" y="0" width="1028" height="687" frameX="2" frameY="2" frameWidth="1024" frameHeight="683"/>
+	<SubTexture name="paper0011" x="740" y="0" width="1028" height="687" frameX="2" frameY="2" frameWidth="1024" frameHeight="683"/>
+</TextureAtlas>
