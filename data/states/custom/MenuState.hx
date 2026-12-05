@@ -6,7 +6,6 @@ import flixel.text.FlxTextAlign;
 import flixel.text.FlxTextBorderStyle;
 import flixel.util.FlxColor;
 import flixel.effects.FlxFlicker;
-import flixel.sound.FlxSound; // Импорт для работы со звуком
 import funkin.backend.chart.Chart;
 import funkin.game.PlayState;
 import Sys;
@@ -22,17 +21,12 @@ var buttTween2:FlxTween;
 var pixelTween:FlxTween;
 var canSelect:Bool;
 var timer:FlxTimer;
-var menuAmbience:FlxSound; // Переменная для вашего трека
 static var heartClickCount:Int;
 
 function create() {
-    // Заглушаем стандартную музыку меню
+    // playing menu music if its not playing
     if (FlxG.sound.music == null) CoolUtil.playMenuSong();
     if (FlxG.sound.music != null) FlxG.sound.music.volume = 0;
-
-    // Загружаем и запускаем music/menu.ogg с зацикливанием (true)
-    menuAmbience = FlxG.sound.load(Paths.music('menu'), 1.0, true);
-    menuAmbience.play();
 
     // creating heart
     heart = new FlxSprite(960, 136);
@@ -96,16 +90,16 @@ function update() {
     }
 
     if (FlxG.keys.justPressed.TAB) {
-        openSubState(new ModSwitchMenu());
-        persistentUpdate = false;
-        persistentDraw = true;
-    }
+		openSubState(new ModSwitchMenu());
+		persistentUpdate = false;
+		persistentDraw = true;
+	}
 
     if (FlxG.keys.justPressed.SEVEN) {
-        persistentUpdate = false;
-        persistentDraw = true;
-        openSubState(new EditorPicker());
-    }
+		persistentUpdate = false;
+		persistentDraw = true;
+		openSubState(new EditorPicker());
+	}
 
     if (canSelect) {
         if (FlxG.mouse.overlaps(playButt)) {
@@ -163,13 +157,5 @@ function destroy() {
     FlxFlicker.stopFlickering(playButt);
     heart.shader = null;
     pixelate = null;
-    
-    // Останавливаем и удаляем ваш трек при выходе из меню
-    if (menuAmbience != null) {
-        menuAmbience.stop();
-        menuAmbience.destroy();
-    }
-    
-    // Возвращаем громкость стандартной музыке
     if (FlxG.sound.music != null) FlxG.sound.music.volume = 1;
 }
